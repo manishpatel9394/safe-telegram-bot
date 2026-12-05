@@ -1,3 +1,4 @@
 python-telegram-bot==22.5
 aiohttp==3.13.2
 python-dotenv==1.2.1
+rich==2.2.2
